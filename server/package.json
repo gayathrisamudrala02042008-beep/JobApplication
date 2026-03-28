@@ -1,0 +1,19 @@
+{
+  "name": "job-portal-server",
+  "version": "1.0.0",
+  "description": "JSON Server backend for Job Portal Application",
+  "main": "index.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3001"
+  },
+  "keywords": [
+    "json-server",
+    "jobs",
+    "api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}

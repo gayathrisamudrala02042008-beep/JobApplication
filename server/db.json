@@ -1,0 +1,494 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Frontend React Developer",
+      "company": "TechWave Solutions",
+      "location": "Bengaluru, India",
+      "salary": "₹10,00,000 - ₹14,00,000",
+      "experience": "2-4 years",
+      "description": "We are looking for a skilled React developer to build scalable web applications. You will work closely with designers and backend engineers to deliver high-quality user experiences.",
+      "image": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg"
+    },
+    {
+      "id": 2,
+      "title": "Full Stack Developer (MERN)",
+      "company": "CloudBridge IT",
+      "location": "Hyderabad, India",
+      "salary": "₹12,00,000 - ₹16,00,000",
+      "experience": "3-5 years",
+      "description": "Join our product team as a MERN stack developer to build end-to-end web solutions. Strong experience with React, Node.js, Express, and MongoDB is required.",
+      "image": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg"
+    },
+    {
+      "id": 3,
+      "title": "Backend Node.js Engineer",
+      "company": "DataSphere Labs",
+      "location": "Pune, India",
+      "salary": "₹11,00,000 - ₹15,00,000",
+      "experience": "3-6 years",
+      "description": "Build and maintain RESTful APIs using Node.js and Express. Experience with SQL/NoSQL databases and microservices architecture is preferred.",
+      "image": "https://images.pexels.com/photos/3861972/pexels-photo-3861972.jpeg"
+    },
+    {
+      "id": 4,
+      "title": "UI/UX Designer",
+      "company": "PixelCraft Studios",
+      "location": "Remote",
+      "salary": "₹8,00,000 - ₹12,00,000",
+      "experience": "2-5 years",
+      "description": "Design intuitive and modern interfaces for web and mobile products. You should have a strong portfolio of UI/UX work and experience with Figma or Sketch.",
+      "image": "https://images.pexels.com/photos/1181465/pexels-photo-1181465.jpeg"
+    },
+    {
+      "id": 5,
+      "title": "DevOps Engineer",
+      "company": "Nimbus Cloud Services",
+      "location": "Gurugram, India",
+      "salary": "₹13,00,000 - ₹18,00,000",
+      "experience": "4-7 years",
+      "description": "Implement CI/CD pipelines, manage cloud infrastructure (AWS/Azure), and ensure high availability of production systems.",
+      "image": "https://images.pexels.com/photos/3861958/pexels-photo-3861958.jpeg"
+    },
+    {
+      "id": 6,
+      "title": "Java Spring Boot Developer",
+      "company": "FinCore Systems",
+      "location": "Mumbai, India",
+      "salary": "₹10,00,000 - ₹15,00,000",
+      "experience": "3-6 years",
+      "description": "Develop secure and high-performance backend services using Java, Spring Boot, and REST APIs. Knowledge of banking/finance domain is a plus.",
+      "image": "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg"
+    },
+    {
+      "id": 8,
+      "title": "Mobile App Developer (React Native)",
+      "company": "AppNest Technologies",
+      "location": "Remote",
+      "salary": "₹9,00,000 - ₹13,00,000",
+      "experience": "2-4 years",
+      "description": "Build and maintain cross-platform mobile applications using React Native. Experience with publishing apps to Play Store/App Store is required.",
+      "image": "https://images.pexels.com/photos/1181243/pexels-photo-1181243.jpeg"
+    },
+    {
+      "id": 9,
+      "title": "QA Automation Engineer",
+      "company": "QualityFirst Labs",
+      "location": "Noida, India",
+      "salary": "₹8,00,000 - ₹12,00,000",
+      "experience": "2-5 years",
+      "description": "Design and implement automated test scripts using Selenium or Cypress. Work closely with developers to ensure product quality.",
+      "image": "https://images.pexels.com/photos/3861948/pexels-photo-3861948.jpeg"
+    },
+    {
+      "id": 10,
+      "title": "Machine Learning Engineer",
+      "company": "AI Innovate Labs",
+      "location": "Bengaluru, India",
+      "salary": "₹15,00,000 - ₹22,00,000",
+      "experience": "3-7 years",
+      "description": "Develop and deploy machine learning models for production use. Strong Python skills and experience with TensorFlow/PyTorch are required.",
+      "image": "https://images.pexels.com/photos/1181676/pexels-photo-1181676.jpeg"
+    },
+    {
+      "id": 11,
+      "title": "Cloud Architect",
+      "company": "Skyline Cloud Consulting",
+      "location": "Bengaluru, India",
+      "salary": "₹22,00,000 - ₹30,00,000",
+      "experience": "8-12 years",
+      "description": "Design large scale cloud architectures on AWS and Azure, define governance and security best practices, and guide implementation teams.",
+      "image": "https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg"
+    },
+    {
+      "id": 12,
+      "title": "Product Manager - SaaS",
+      "company": "NovaSoft Labs",
+      "location": "Pune, India",
+      "salary": "₹18,00,000 - ₹26,00,000",
+      "experience": "5-9 years",
+      "description": "Drive product roadmap, collaborate with engineering and design, and use data to make informed decisions for our B2B SaaS platform.",
+      "image": "https://images.pexels.com/photos/3184325/pexels-photo-3184325.jpeg"
+    },
+    {
+      "id": 13,
+      "title": "Technical Support Engineer",
+      "company": "HelpDesk Pro",
+      "location": "Gurugram, India",
+      "salary": "₹4,50,000 - ₹7,00,000",
+      "experience": "1-3 years",
+      "description": "Troubleshoot customer issues, reproduce bugs, and work with engineering teams to resolve production incidents in a timely manner.",
+      "image": "https://images.pexels.com/photos/886743/pexels-photo-886743.jpeg"
+    },
+    {
+      "id": 14,
+      "title": "Business Analyst - IT",
+      "company": "LogicBridge Consulting",
+      "location": "Mumbai, India",
+      "salary": "₹8,00,000 - ₹13,00,000",
+      "experience": "3-6 years",
+      "description": "Work with stakeholders to gather requirements, document business processes, and translate needs into technical specifications.",
+      "image": "https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg"
+    },
+    {
+      "id": 15,
+      "title": "Site Reliability Engineer",
+      "company": "Uptime Systems",
+      "location": "Remote",
+      "salary": "₹16,00,000 - ₹22,00,000",
+      "experience": "4-8 years",
+      "description": "Improve reliability and performance of production systems using monitoring, incident management, and capacity planning.",
+      "image": "https://images.pexels.com/photos/3862130/pexels-photo-3862130.jpeg"
+    },
+    {
+      "id": 16,
+      "title": "Angular Developer",
+      "company": "FrontArc Technologies",
+      "location": "Hyderabad, India",
+      "salary": "₹9,00,000 - ₹13,00,000",
+      "experience": "3-5 years",
+      "description": "Develop and optimize Angular applications, integrate with REST APIs, and write clean, maintainable front-end code.",
+      "image": "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg"
+    },
+    {
+      "id": 17,
+      "title": "PHP Laravel Developer",
+      "company": "WebWorks Studio",
+      "location": "Kochi, India",
+      "salary": "₹6,00,000 - ₹10,00,000",
+      "experience": "2-4 years",
+      "description": "Build scalable web backends using Laravel, MySQL, and RESTful APIs for various customer-facing projects.",
+      "image": "https://images.pexels.com/photos/3861953/pexels-photo-3861953.jpeg"
+    },
+    {
+      "id": 18,
+      "title": "Golang Backend Engineer",
+      "company": "FastAPI Labs",
+      "location": "Bengaluru, India",
+      "salary": "₹18,00,000 - ₹24,00,000",
+      "experience": "4-7 years",
+      "description": "Design high-performance backend services in Go with gRPC/REST, focusing on concurrency and scalability.",
+      "image": "https://images.pexels.com/photos/3861949/pexels-photo-3861949.jpeg"
+    },
+    {
+      "id": 19,
+      "title": "Data Engineer",
+      "company": "DataForge Analytics",
+      "location": "Pune, India",
+      "salary": "₹14,00,000 - ₹20,00,000",
+      "experience": "3-7 years",
+      "description": "Build robust data pipelines, manage ETL workflows, and ensure data quality using tools like Spark and Airflow.",
+      "image": "https://images.pexels.com/photos/3861966/pexels-photo-3861966.jpeg"
+    },
+    {
+      "id": 20,
+      "title": "Salesforce Developer",
+      "company": "CRM Dynamics",
+      "location": "Noida, India",
+      "salary": "₹8,00,000 - ₹14,00,000",
+      "experience": "2-5 years",
+      "description": "Customize and extend Salesforce using Apex, Lightning Web Components, and integrations with third-party systems.",
+      "image": "https://images.pexels.com/photos/1181455/pexels-photo-1181455.jpeg"
+    },
+    {
+      "id": 21,
+      "title": "Android Developer (Kotlin)",
+      "company": "MobileFirst Apps",
+      "location": "Chennai, India",
+      "salary": "₹9,00,000 - ₹13,50,000",
+      "experience": "3-5 years",
+      "description": "Develop native Android applications using Kotlin, follow Material Design guidelines, and integrate with REST APIs.",
+      "image": "https://images.pexels.com/photos/1181678/pexels-photo-1181678.jpeg"
+    },
+    {
+      "id": 22,
+      "title": "iOS Developer (Swift)",
+      "company": "AppleCore Studio",
+      "location": "Bengaluru, India",
+      "salary": "₹10,00,000 - ₹16,00,000",
+      "experience": "3-6 years",
+      "description": "Build modern iOS applications using Swift and SwiftUI, work with REST/GraphQL and local storage.",
+      "image": "https://images.pexels.com/photos/1181244/pexels-photo-1181244.jpeg"
+    },
+    {
+      "id": 23,
+      "title": "Python Developer",
+      "company": "PyData Solutions",
+      "location": "Pune, India",
+      "salary": "₹8,00,000 - ₹12,00,000",
+      "experience": "2-4 years",
+      "description": "Develop backend services, automation scripts, and data processing tools using Python and related frameworks.",
+      "image": "https://images.pexels.com/photos/1181519/pexels-photo-1181519.jpeg"
+    },
+    {
+      "id": 24,
+      "title": "Information Security Analyst",
+      "company": "SecureNet Labs",
+      "location": "Gurugram, India",
+      "salary": "₹10,00,000 - ₹16,00,000",
+      "experience": "3-6 years",
+      "description": "Monitor security events, conduct vulnerability assessments, and support incident response activities.",
+      "image": "https://images.pexels.com/photos/5380664/pexels-photo-5380664.jpeg"
+    },
+    {
+      "id": 25,
+      "title": "Network Engineer",
+      "company": "NetConnect Systems",
+      "location": "Delhi, India",
+      "salary": "₹7,50,000 - ₹11,00,000",
+      "experience": "2-5 years",
+      "description": "Manage network infrastructure including switches, routers, firewalls, and ensure high availability of corporate networks.",
+      "image": "https://images.pexels.com/photos/1181587/pexels-photo-1181587.jpeg"
+    },
+    {
+      "id": 26,
+      "title": "Scrum Master",
+      "company": "AgileWorks Consulting",
+      "location": "Remote",
+      "salary": "₹12,00,000 - ₹18,00,000",
+      "experience": "4-8 years",
+      "description": "Facilitate Scrum ceremonies, remove impediments, and coach teams on Agile best practices.",
+      "image": "https://images.pexels.com/photos/1181352/pexels-photo-1181352.jpeg"
+    },
+    {
+      "id": 27,
+      "title": "DevSecOps Engineer",
+      "company": "SecurePipeline",
+      "location": "Hyderabad, India",
+      "salary": "₹16,00,000 - ₹24,00,000",
+      "experience": "4-8 years",
+      "description": "Integrate security tools into CI/CD pipelines, manage secrets, and enforce secure coding practices across teams.",
+      "image": "https://images.pexels.com/photos/3861971/pexels-photo-3861971.jpeg"
+    },
+    {
+      "id": 28,
+      "title": "ETL Developer",
+      "company": "DataFlow Tech",
+      "location": "Pune, India",
+      "salary": "₹9,00,000 - ₹13,00,000",
+      "experience": "3-5 years",
+      "description": "Design and implement ETL jobs for data warehousing solutions using tools like Informatica or Talend.",
+      "image": "https://images.pexels.com/photos/3861962/pexels-photo-3861962.jpeg"
+    },
+    {
+      "id": 29,
+      "title": "Power BI Developer",
+      "company": "Insight Dashboards",
+      "location": "Chennai, India",
+      "salary": "₹7,00,000 - ₹11,00,000",
+      "experience": "2-4 years",
+      "description": "Develop interactive dashboards and reports in Power BI, optimize DAX queries, and collaborate with stakeholders.",
+      "image": "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg"
+    },
+    {
+      "id": 30,
+      "title": "Big Data Engineer",
+      "company": "HadoopWorks",
+      "location": "Bengaluru, India",
+      "salary": "₹18,00,000 - ₹26,00,000",
+      "experience": "4-8 years",
+      "description": "Design distributed data processing systems using Hadoop, Spark, Kafka, and related big data technologies.",
+      "image": "https://images.pexels.com/photos/3861973/pexels-photo-3861973.jpeg"
+    },
+    {
+      "id": 31,
+      "title": "RPA Developer (UiPath)",
+      "company": "AutoBot Solutions",
+      "location": "Noida, India",
+      "salary": "₹7,50,000 - ₹11,50,000",
+      "experience": "2-4 years",
+      "description": "Automate repetitive business processes using UiPath and collaborate with business teams to identify automation opportunities.",
+      "image": "https://images.pexels.com/photos/1181472/pexels-photo-1181472.jpeg"
+    },
+    {
+      "id": 32,
+      "title": "SharePoint Developer",
+      "company": "IntraNet Solutions",
+      "location": "Gurugram, India",
+      "salary": "₹8,00,000 - ₹12,00,000",
+      "experience": "3-5 years",
+      "description": "Implement and customize SharePoint sites, workflows, and integrations for enterprise clients.",
+      "image": "https://images.pexels.com/photos/1181359/pexels-photo-1181359.jpeg"
+    },
+    {
+      "id": 33,
+      "title": "Blockchain Developer",
+      "company": "CryptoChain Labs",
+      "location": "Remote",
+      "salary": "₹18,00,000 - ₹28,00,000",
+      "experience": "3-7 years",
+      "description": "Develop smart contracts and decentralized applications on Ethereum or similar platforms, and ensure security best practices.",
+      "image": "https://images.pexels.com/photos/730547/pexels-photo-730547.jpeg"
+    },
+    {
+      "id": 34,
+      "title": "AR/VR Developer",
+      "company": "Immersive Tech",
+      "location": "Bengaluru, India",
+      "salary": "₹12,00,000 - ₹18,00,000",
+      "experience": "3-6 years",
+      "description": "Build augmented and virtual reality experiences using Unity or Unreal Engine for enterprise and consumer use cases.",
+      "image": "https://images.pexels.com/photos/3945673/pexels-photo-3945673.jpeg"
+    },
+    {
+      "id": 35,
+      "title": "Technical Writer",
+      "company": "DocuTech",
+      "location": "Pune, India",
+      "salary": "₹6,00,000 - ₹9,00,000",
+      "experience": "2-4 years",
+      "description": "Create clear technical documentation, API references, and user guides for software products.",
+      "image": "https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg"
+    },
+    {
+      "id": 36,
+      "title": "IT Project Manager",
+      "company": "ProManage IT",
+      "location": "Mumbai, India",
+      "salary": "₹18,00,000 - ₹26,00,000",
+      "experience": "7-12 years",
+      "description": "Manage end-to-end delivery of IT projects, handle stakeholder expectations, and maintain project documentation and budgets.",
+      "image": "https://images.pexels.com/photos/1181359/pexels-photo-1181359.jpeg"
+    },
+    {
+      "id": 37,
+      "title": "Testing Lead",
+      "company": "QualityEdge",
+      "location": "Hyderabad, India",
+      "salary": "₹12,00,000 - ₹18,00,000",
+      "experience": "6-10 years",
+      "description": "Lead a team of QA engineers, define test strategies, and ensure high-quality releases across multiple applications.",
+      "image": "https://images.pexels.com/photos/3861840/pexels-photo-3861840.jpeg"
+    },
+    {
+      "id": 38,
+      "title": "React Native Lead",
+      "company": "MobileBridge",
+      "location": "Remote",
+      "salary": "₹16,00,000 - ₹22,00,000",
+      "experience": "5-8 years",
+      "description": "Lead a team of React Native developers, define mobile architecture, and drive best practices for app performance.",
+      "image": "https://images.pexels.com/photos/1181464/pexels-photo-1181464.jpeg"
+    },
+    {
+      "id": 39,
+      "title": "SAP ABAP Consultant",
+      "company": "ERPLogic",
+      "location": "Chennai, India",
+      "salary": "₹10,00,000 - ₹16,00,000",
+      "experience": "4-7 years",
+      "description": "Design and implement SAP ABAP solutions, work with functional teams, and support system upgrades.",
+      "image": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg"
+    },
+    {
+      "id": 40,
+      "title": "Oracle DBA",
+      "company": "DBSecure",
+      "location": "Bengaluru, India",
+      "salary": "₹12,00,000 - ₹18,00,000",
+      "experience": "5-9 years",
+      "description": "Administer Oracle databases, perform backup and recovery tasks, and ensure optimal performance and security.",
+      "image": "https://images.pexels.com/photos/1181467/pexels-photo-1181467.jpeg"
+    },
+    {
+      "id": 41,
+      "title": "Azure Cloud Engineer",
+      "company": "BlueCloud Systems",
+      "location": "Noida, India",
+      "salary": "₹13,00,000 - ₹19,00,000",
+      "experience": "4-7 years",
+      "description": "Design and deploy workloads on Azure, manage resources using ARM templates and Terraform, and optimize cloud costs.",
+      "image": "https://images.pexels.com/photos/3861963/pexels-photo-3861963.jpeg"
+    },
+    {
+      "id": 42,
+      "title": "AWS Solutions Architect",
+      "company": "CloudPrime",
+      "location": "Gurugram, India",
+      "salary": "₹18,00,000 - ₹26,00,000",
+      "experience": "5-9 years",
+      "description": "Architect AWS-based solutions with focus on security, scalability, and cost efficiency for enterprise customers.",
+      "image": "https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg"
+    },
+    {
+      "id": 43,
+      "title": "Kubernetes Administrator",
+      "company": "ClusterOps",
+      "location": "Pune, India",
+      "salary": "₹14,00,000 - ₹20,00,000",
+      "experience": "4-7 years",
+      "description": "Manage Kubernetes clusters, implement GitOps workflows, and optimize containerized workloads.",
+      "image": "https://images.pexels.com/photos/3861975/pexels-photo-3861975.jpeg"
+    },
+    {
+      "id": 44,
+      "title": "AI Research Engineer",
+      "company": "DeepVision Labs",
+      "location": "Bengaluru, India",
+      "salary": "₹20,00,000 - ₹30,00,000",
+      "experience": "4-8 years",
+      "description": "Research and implement cutting-edge AI algorithms in vision and NLP, and publish findings internally and externally.",
+      "image": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg"
+    },
+    {
+      "id": 45,
+      "title": "Game Developer (Unity)",
+      "company": "PlayCraft Studios",
+      "location": "Remote",
+      "salary": "₹10,00,000 - ₹16,00,000",
+      "experience": "3-6 years",
+      "description": "Build and optimize 2D/3D games in Unity, collaborate with artists and designers, and handle deployments to multiple platforms.",
+      "image": "https://images.pexels.com/photos/3945683/pexels-photo-3945683.jpeg"
+    },
+    {
+      "id": 46,
+      "title": "Linux System Administrator",
+      "company": "KernelOps",
+      "location": "Chennai, India",
+      "salary": "₹7,50,000 - ₹12,00,000",
+      "experience": "3-6 years",
+      "description": "Manage Linux servers, automate tasks with shell scripting, and ensure system security and uptime.",
+      "image": "https://images.pexels.com/photos/1181498/pexels-photo-1181498.jpeg"
+    },
+    {
+      "id": 47,
+      "title": "Technical Recruiter - IT",
+      "company": "TalentHive",
+      "location": "Hyderabad, India",
+      "salary": "₹5,00,000 - ₹9,00,000",
+      "experience": "2-4 years",
+      "description": "Source and screen technical candidates, coordinate interviews, and partner with hiring managers to fulfill staffing needs.",
+      "image": "https://images.pexels.com/photos/1181424/pexels-photo-1181424.jpeg"
+    },
+    {
+      "id": 48,
+      "title": "Front Office IT Support",
+      "company": "RetailTech",
+      "location": "Delhi, India",
+      "salary": "₹3,50,000 - ₹6,00,000",
+      "experience": "0-2 years",
+      "description": "Provide onsite IT support to retail stores, troubleshoot POS systems, and coordinate with central IT teams.",
+      "image": "https://images.pexels.com/photos/886743/pexels-photo-886743.jpeg"
+    },
+    {
+      "id": 49,
+      "title": "Junior Web Developer",
+      "company": "BrightWeb Agency",
+      "location": "Kolkata, India",
+      "salary": "₹3,00,000 - ₹5,00,000",
+      "experience": "0-1 years",
+      "description": "Support senior developers in building and maintaining client websites using HTML, CSS, JavaScript, and CMS platforms.",
+      "image": "https://images.pexels.com/photos/1181263/pexels-photo-1181263.jpeg"
+    },
+    {
+      "id": 50,
+      "title": "Senior Full Stack Engineer",
+      "company": "NextGen Platforms",
+      "location": "Bengaluru, India",
+      "salary": "₹24,00,000 - ₹32,00,000",
+      "experience": "7-12 years",
+      "description": "Own end-to-end design and implementation of complex web applications using modern front-end and back-end technologies.",
+      "image": "https://images.pexels.com/photos/3861964/pexels-photo-3861964.jpeg"
+    }
+  ]
+}
